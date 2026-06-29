@@ -1,0 +1,109 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    transition:0.4s;
+}
+
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1600")
+    center/cover no-repeat;
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+.product-card{
+    transition:.3s;
+    overflow:hidden;
+    border:none;
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+}
+
+.product-card:hover{
+    transform:translateY(-10px);
+}
+
+.product-card img{
+    height:250px;
+    object-fit:cover;
+}
+
+#features i{
+    margin-bottom:15px;
+}
+
+form input,
+form textarea{
+    border-radius:10px !important;
+}
+
+footer{
+    margin-top:40px;
+}
+
+.dark{
+    background:#121212;
+    color:white;
+}
+
+.dark .navbar{
+    background:#000 !important;
+}
+
+.dark .card{
+    background:#222;
+    color:white;
+}
+
+.dark .bg-light{
+    background:#1f1f1f !important;
+}
+
+.dark input,
+.dark textarea{
+    background:#333;
+    color:white;
+    border:1px solid #666;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder{
+    color:#ccc;
+}
+
+.btn{
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+@media(max-width:768px){
+
+.hero{
+    height:80vh;
+}
+
+.hero h1{
+    font-size:38px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+}
